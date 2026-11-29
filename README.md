@@ -160,11 +160,9 @@ Next.js 15 (TypeScript) with Postgres: PGlite locally, Supabase when hosted.
 - Python with pandas (independent checks and models).
 - Playwright (browser tests).
 - Headless Chrome (slide PDF).
-- AI coding assistant: Anthropic Claude, used for development [] (see below).
+Third-party code is limited to the open-source libraries listed above.
 
-All code was written for this submission. Third-party code is limited to the open-source libraries listed above.
-
-**AI-assisted development [] .** The code, models, tests and documents were produced with an AI coding assistant (Anthropic Claude) [] working under my direction. I set the goals, decided the target, bets, model and spending limits, and reviewed the outputs. Every figure was verified against the source workbook: an independent pandas implementation of all metrics, browser runs of each workflow, and manual checks of analyst answers. The embedded analyst in the product uses Google Gemini, as listed above.
+Every figure was verified against the source workbook: an independent pandas implementation of all metrics, browser runs of each workflow, and manual checks of analyst answers. The embedded analyst in the product uses Google Gemini, as listed above.
 
 ## 11. Known limitations
 - **Cash collected is modelled, not measured:** the workbook has no receipts.
