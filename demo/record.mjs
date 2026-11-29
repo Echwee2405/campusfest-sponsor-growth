@@ -1,7 +1,7 @@
-// Records the captioned demo. Usage: node record.mjs <out-dir> <changed-workbook.xlsx>  (app running on :3100; needs playwright-core and Chrome)
 // Records a captioned walkthrough of the running app (http://localhost:3100) with installed Chrome.
 import { chromium } from "playwright-core";
-import { mkdirSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+const AUD = JSON.parse(readFileSync("audio/index.json", "utf8")); const LOG = []; let t0 = 0;
 
 const B = "http://localhost:3100";
 const OUT = process.argv[2];
@@ -30,9 +30,9 @@ await ctx.addInitScript(() => {
   window.__renderCap = render;
   document.addEventListener("DOMContentLoaded", render);
 });
-const page = await ctx.newPage();
+const page = await ctx.newPage(); t0 = Date.now();
 const wait = (ms) => page.waitForTimeout(ms);
-async function cap(text, ms = 3500) { await page.evaluate((t) => { sessionStorage.setItem("cap", t); window.__renderCap?.(); }, text); await wait(ms); }
+async function cap(text, ms = 3500) { await page.evaluate((t) => { sessionStorage.setItem("cap", t); window.__renderCap?.(); }, text); const a = AUD[text]; if (a) LOG.push({ file: a.file, t: (Date.now() - t0) / 1000 }); await wait(Math.max(ms, a ? a.dur * 1000 + 700 : 0)); }
 async function go(path, text, ms) { await page.goto(B + path); await page.waitForLoadState("networkidle"); if (text) await cap(text, ms); }
 async function scrollTo(sel) { await page.locator(sel).first().scrollIntoViewIfNeeded(); await wait(700); }
 async function ask(q, ms = 3000) {
@@ -127,4 +127,4 @@ await cap("What-if: renewals at 25% would collect ₹22.6L instead of ₹25.1L",
 await go("/", "Run it: hosted link, start.cmd / start.sh, or Docker. Thank you.", 4000);
 
 await ctx.close(); await browser.close();
-console.log("done");
+writeFileSync(OUT + "/timeline.json", JSON.stringify(LOG, null, 1)); console.log("done", LOG.length);
