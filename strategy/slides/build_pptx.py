@@ -17,7 +17,7 @@ OUT = HERE.parent / "Strategy.pptx"
 FONT = "Calibri"
 INK, MUTED, BLUE, DARK_BLUE = RGBColor(0x19, 0x19, 0x19), RGBColor(0x55, 0x55, 0x55), RGBColor(0x23, 0x70, 0xCD), RGBColor(0x0F, 0x4A, 0x96)
 CLASS_COLOR = {"ok": RGBColor(0x0A, 0x7A, 0x1C), "warn": RGBColor(0x9A, 0x64, 0x00), "bad": RGBColor(0xC6, 0x2A, 0x2B)}
-LINE, HEAD_BG, TILE_BG, WHITE = RGBColor(0xE0, 0xE0, 0xDC), RGBColor(0xF6, 0xF6, 0xF4), RGBColor(0xF3, 0xF7, 0xFD), RGBColor(0xFF, 0xFF, 0xFF)
+LINE, HEAD_BG, TILE_BG, WHITE = RGBColor(0xE0, 0xE0, 0xDC), RGBColor(0xFF, 0xFF, 0xFF), RGBColor(0xEE, 0xF4, 0xFC), RGBColor(0xFF, 0xFF, 0xFF)
 
 soup = BeautifulSoup((HERE / "slides.html").read_text(encoding="utf-8"), "html.parser")
 prs = Presentation()
@@ -38,7 +38,7 @@ def runs(node, bold=False, italic=False, color=None, small=False):
             out.append(("\n", bold, italic, color, None, small))
             continue
         cls = ch.get("class") or []
-        c = next((CLASS_COLOR[k] for k in cls if k in CLASS_COLOR), color)
+        c = next((CLASS_COLOR[k] for k in cls if k in CLASS_COLOR), MUTED if "muted" in cls else color)
         if "S" in cls or "A" in cls:  # Sourced / Assumed tags
             out.append((" [" + ch.get_text() + "]", bold, italic, MUTED, None, True))
             continue
@@ -115,10 +115,13 @@ def box_content(div):
     return items
 
 
+BOX_BG = RGBColor(0xF5, 0xF7, 0xFA)
+
+
 def write_box(slide, x, y, w, h, div, size):
-    card(slide, x, y, w, h)
+    card(slide, x, y, w, h, BOX_BG, None)
     items = [it for it in box_content(div) if it[0] != "table"]
-    tb = slide.shapes.add_textbox(Inches(x + 0.1), Inches(y + 0.07), Inches(w - 0.2), Inches(h - 0.14))
+    tb = slide.shapes.add_textbox(Inches(x + 0.16), Inches(y + 0.12), Inches(w - 0.32), Inches(h - 0.24))
     tf = tb.text_frame; tf.word_wrap = True
     for side in ("margin_left", "margin_right", "margin_top", "margin_bottom"):
         setattr(tf, side, 0)
@@ -160,7 +163,7 @@ def write_table(slide, x, y, w, table, size, col_w=None, row_h=0.2):
         for i, cw in enumerate(col_w):
             t.columns[i].width = Inches(w * cw / tot)
     for ri, tr in enumerate(rows):
-        t.rows[ri].height = Inches(row_h)
+        t.rows[ri].height = Inches(0.3 if ri == 0 else row_h)
         for ci, cell_el in enumerate(tr.find_all(["th", "td"])):
             cell = t.cell(ri, ci)
             head = cell_el.name == "th"
@@ -176,14 +179,38 @@ def write_table(slide, x, y, w, table, size, col_w=None, row_h=0.2):
     return shape
 
 
-def header(slide, sec):
-    textbox(slide, 0.45, 0.08, 12.4, 0.22, [runs(sec.find(class_="links"))], 8, MUTED)
-    textbox(slide, 0.45, 0.34, 12.4, 0.25, [runs(sec.find(class_="kicker"))], 10, BLUE, bold=True)
-    textbox(slide, 0.45, 0.56, 12.4, 0.5, [runs(sec.find("h1"))], 22, INK, bold=True)
+M, W = 0.55, 12.23
+GAP = 0.25
+
+
+def header(slide, sec, sub_y=1.18):
+    textbox(slide, M, 0.42, W, 0.25, [runs(sec.find(class_="kicker"))], 10.5, BLUE, bold=True)
+    textbox(slide, M, 0.62, W, 0.55, [runs(sec.find("h1"))], 26, INK, bold=True)
+    textbox(slide, M, sub_y, W, 0.3, [runs(sec.find(class_="sub"))], 12, MUTED)
 
 
 def footer(slide, sec):
-    textbox(slide, 0.45, 7.0, 12.4, 0.4, [runs(sec.find(class_="foot"))], 7.5, MUTED)
+    tb = textbox(slide, M, 6.85, W, 0.3, [], 10.5, MUTED)
+    p = tb.text_frame.paragraphs[0]
+    for k, span in enumerate(sec.find(class_="links").find_all("span", recursive=False)):
+        for text, b, it, c, href, small in runs(span):
+            r = p.add_run(); r.text = text
+            r.font.name, r.font.size, r.font.bold = FONT, Pt(10.5), bool(b or href)
+            r.font.color.rgb = DARK_BLUE if href else MUTED
+            if href:
+                r.hyperlink.address = href
+        if k < 2:
+            r = p.add_run(); r.text = "        "; r.font.size = Pt(10.5)
+    textbox(slide, M, 7.13, W, 0.25, [runs(sec.find(class_="foot"))], 8, MUTED)
+
+
+def three(slide, sec, y, h, widths, size):
+    boxes = sec.find(class_="cols").find_all(class_="box", recursive=False)
+    avail = W - GAP * (len(boxes) - 1); x = M; out = []
+    for wv, b in zip(widths, boxes):
+        bw = avail * wv / sum(widths); out.append((x, bw, b))
+        x += bw + GAP
+    return out
 
 
 secs = soup.find_all("section")
@@ -191,57 +218,45 @@ secs = soup.find_all("section")
 # ---- slide 1 ----
 s, sec = prs.slides.add_slide(BLANK), secs[0]
 header(s, sec)
-textbox(s, 0.45, 1.02, 12.4, 0.3, [runs(sec.find(class_="sub"))], 10.5, MUTED)
+tw = (W - 2 * 0.19) / 3
 for i, tile in enumerate(sec.find_all(class_="tile")):
     hl = "hl" in tile["class"]
-    x = 0.45 + i * (12.43 / 3)
-    card(s, x, 1.35, 12.43 / 3 - 0.1, 0.78, BLUE if hl else TILE_BG, None)
+    x = M + i * (tw + 0.19)
+    card(s, x, 1.55, tw, 0.95, BLUE if hl else TILE_BG, None)
     col = WHITE if hl else INK
-    tb = textbox(s, x + 0.12, 1.4, 12.43 / 3 - 0.3, 0.7, [], 9, col)
+    tb = textbox(s, x + 0.18, 1.6, tw - 0.3, 0.88, [], 9, col)
     tf = tb.text_frame
-    for k, (cls, sz, b) in enumerate((("lab", 8.5, False), ("v", 20, True), ("s", 8, False))):
+    for k, (cls, sz, b) in enumerate((("lab", 10, False), ("v", 26, True), ("s", 10, False))):
         p = tf.paragraphs[0] if k == 0 else tf.add_paragraph()
-        el = tile.find(class_=cls)
-        for text, rb, it, c, href, small in runs(el):
+        for text, rb, it, c, href, small in runs(tile.find(class_=cls)):
             r = p.add_run(); r.text = text
-            r.font.name, r.font.size, r.font.bold = FONT, Pt(sz - (1 if small else 0)), b or rb
+            r.font.name, r.font.size, r.font.bold = FONT, Pt(sz - (2 if small else 0)), b or rb
             r.font.color.rgb = col
-boxes = sec.find(class_="cols").find_all(class_="box", recursive=False)
-widths = [1.05, 1.5, 1.0]; tot = sum(widths); gap = 0.18; avail = 12.43 - 2 * gap
-xs, x = [], 0.45
-for wv in widths:
-    xs.append((x, avail * wv / tot)); x += avail * wv / tot + gap
-write_box(s, xs[0][0], 2.25, xs[0][1], 4.65, boxes[0], 10)
-write_box(s, xs[2][0], 2.25, xs[2][1], 4.65, boxes[2], 10)
-# funnel box: heading, table, note
-bx, bw = xs[1]
-card(s, bx, 2.25, bw, 4.65)
-textbox(s, bx + 0.1, 2.32, bw - 0.2, 0.45, [runs(boxes[1].find("h3"))], 11.5, DARK_BLUE, bold=True)
-write_table(s, bx + 0.1, 2.8, bw - 0.2, boxes[1].find("table"), 9.2, [2.2, 0.8, 0.7, 0.7, 2.0], 0.3)
-textbox(s, bx + 0.1, 5.75, bw - 0.2, 1.1, [runs(boxes[1].find("p"))], 9, MUTED)
+cols = three(s, sec, 0, 0, [1, 1.25, 1], 12)
+for idx in (0, 2):
+    x, bw, b = cols[idx]
+    write_box(s, x, 2.68, bw, 3.55, b, 12.5)
+x, bw, b = cols[1]
+card(s, x, 2.68, bw, 3.55, BOX_BG, None)
+textbox(s, x + 0.16, 2.8, bw - 0.32, 0.35, [runs(b.find("h3"))], 13.5, DARK_BLUE, bold=True)
+write_table(s, x + 0.16, 3.18, bw - 0.32, b.find("table"), 11, [2.4, 1.0, 0.8, 0.8], 0.33)
+textbox(s, x + 0.16, 5.6, bw - 0.32, 0.55, [runs(b.find("p"))], 9.5, MUTED)
 footer(s, sec)
 
 # ---- slide 2 ----
 s, sec = prs.slides.add_slide(BLANK), secs[1]
 header(s, sec)
-textbox(s, 0.45, 1.0, 12.4, 0.55, [runs(sec.find(class_="sub"))], 9.5, MUTED)
-write_table(s, 0.45, 1.6, 12.43, sec.find("table", recursive=False), 8.2, [0.3, 3.1, 2.3, 1.1, 0.6, 1.5, 2.7, 0.7], 0.2)
-boxes = sec.find(class_="cols").find_all(class_="box", recursive=False)
-w3 = [1, 1, 1.2]; avail = 12.43 - 2 * gap; x = 0.45
-for wv, b in zip(w3, boxes):
-    bw = avail * wv / sum(w3)
-    write_box(s, x, 5.55, bw, 1.38, b, 9); x += bw + gap
+write_table(s, M, 1.6, W, sec.find("table", recursive=False), 10, [0.3, 5.8, 1.1, 0.8, 2.6, 0.9], 0.5)
+for x, bw, b in three(s, sec, 0, 0, [1, 1, 1], 10.5):
+    write_box(s, x, 5.45, bw, 0.95, b, 10.5)
 footer(s, sec)
 
 # ---- slide 3 ----
 s, sec = prs.slides.add_slide(BLANK), secs[2]
 header(s, sec)
-textbox(s, 0.45, 1.02, 12.4, 0.4, [runs(sec.find(class_="sub"))], 9.5, MUTED)
-write_table(s, 0.45, 1.5, 12.43, sec.find("table", recursive=False), 8.2, [2.1, 1.6, 0.6, 1.9, 1.9, 1.9], 0.2)
-boxes = sec.find(class_="cols").find_all(class_="box", recursive=False)
-x = 0.45; bw = (12.43 - 2 * gap) / 3
-for b in boxes:
-    write_box(s, x, 5.65, bw, 1.28, b, 9); x += bw + gap
+write_table(s, M, 1.6, W, sec.find("table", recursive=False), 9.5, [2.0, 1.75, 0.6, 2.25, 2.25, 2.25], 0.6)
+for x, bw, b in three(s, sec, 0, 0, [1, 1, 1], 10.5):
+    write_box(s, x, 5.7, bw, 0.85, b, 10.5)
 footer(s, sec)
 
 prs.core_properties.author = "Himavarsha"
