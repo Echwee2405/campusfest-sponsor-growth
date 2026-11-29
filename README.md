@@ -2,11 +2,16 @@
 
 **Himavarsha · RISA Labs Growth APM assignment · Challenge B (sponsorship cash collected before the festival)**
 
+**Links**
+- Live app: https://campusfest-sponsor-growth.vercel.app
+- Code: https://github.com/Echwee2405/campusfest-sponsor-growth
+- Files and demo video (Google Drive): https://drive.google.com/drive/folders/1P0moSzBPaqca1auke1RsklfqlLhlrKV6
+
 | Deliverable | Where |
 |---|---|
-| 3-slide strategy | [strategy/Strategy.pdf](strategy/Strategy.pdf) |
+| 3-slide strategy | [strategy/Strategy.pdf](strategy/Strategy.pdf) · editable [strategy/Strategy.pptx](strategy/Strategy.pptx) |
 | Working product (dashboard, campaign and task management, AI analyst) | Hosted link: **https://campusfest-sponsor-growth.vercel.app** · run locally below |
-| Demo video (4 min, captioned) | [demo/Sponsor-Growth-Center-demo.mp4](demo/Sponsor-Growth-Center-demo.mp4) |
+| Demo video (4 min, captioned) | [demo/Sponsor-Growth-Center-demo.mp4](demo/Sponsor-Growth-Center-demo.mp4) · also in the Drive folder |
 
 **Decision:** aim for **₹25.1L cash collected before the festival** (base), with a **₹36.1L stretch**. In 2025, ₹20.0L of cash deals was reported and nothing records the cash actually received. The plan targets cash in the bank and moves effort to the channels that produced every 2025 deal.
 

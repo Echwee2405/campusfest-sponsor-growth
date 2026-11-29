@@ -66,12 +66,22 @@ td.n, th.n { text-align: right; white-space: nowrap; font-variant-numeric: tabul
 .foot { position: absolute; bottom: 0.14in; left: 0.45in; right: 0.45in; font-size: 7.2pt; color: #777; }
 .ok { color: #0a7a1c; font-weight: 700; } .warn { color: #9a6400; font-weight: 700; } .bad { color: #c62a2b; font-weight: 700; }
 .small { font-size: 8pt; color: #555; }
+.links { position: absolute; top: 0.11in; left: 0.45in; right: 0.45in; font-size: 7.6pt; color: #555; }
+.links a { color: #0f4a96; text-decoration: none; }
 .tile.hl .A { background: #fff; color: #0f4a96; }
 .s1 p, .s1 li { font-size: 10pt; line-height: 1.38; }
 .s1 table { font-size: 9.4pt; }
 .s1 .small { font-size: 8.8pt; }
 .s1 .box h3 { font-size: 11.5pt; }
+.s2 th, .s2 td { padding: 2px 5px; }
+.s2 .sub { margin-bottom: 4px; }
+.s2 .box li, .s2 .box p { margin-bottom: 1px; }
 """
+
+LIVE = "https://campusfest-sponsor-growth.vercel.app"
+REPO = "https://github.com/Echwee2405/campusfest-sponsor-growth"
+DRIVE = "https://drive.google.com/drive/folders/1P0moSzBPaqca1auke1RsklfqlLhlrKV6"
+LINKS = f'<div class="links"><b>Live app:</b> <a href="{LIVE}">{LIVE}</a> &nbsp;·&nbsp; <b>Code:</b> <a href="{REPO}">{REPO}</a> &nbsp;·&nbsp; <b>Files and demo video:</b> <a href="{DRIVE}">{DRIVE}</a></div>'
 
 # ---------- slide 1 ----------
 funnel_rows = [
@@ -84,6 +94,7 @@ funnel_rows = [
 ]
 s1 = f"""
 <section class="slide s1">
+  {LINKS}
   <div class="kicker">CampusFest Mumbai · Challenge B: sponsorship growth · Himavarsha</div>
   <h1>Aim for {L(BASE['collected_pre_event_inr'])} collected before the festival, stretch {L(STRETCH['collected_pre_event_inr'])}</h1>
   <div class="sub">2025 reported {L(A['cash_reported'])} in confirmed cash deals (plus {L(A['in_kind_reported'])} in-kind), but the data records no cash received. The plan targets <b>cash in the bank</b>, built bottom-up from the 2025 workbook.</div>
@@ -142,7 +153,8 @@ bet_rows = "".join(
     for i, b in enumerate(order))
 sb, ss = AN["scenarios"]["base"], AN["scenarios"]["stretch"]
 s2 = f"""
-<section class="slide">
+<section class="slide s2">
+  {LINKS}
   <div class="kicker">Where we place our bets · budget {L(AN['budget_allocated_inr'])} of {L(BETS['season']['budget_total_inr'])} <span class="A">Assumed</span></div>
   <h1>Five bets lift cash collected from {L(sb['baseline_collected_inr'])} to {L(sb['target_collected_inr'])} (stretch {L(ss['target_collected_inr'])})</h1>
   <div class="sub"><b>Baseline</b> = repeat the 2025 motion (no renewals, 2025 warm intake, full cold volume, no advance). <b>Framework:</b> expected ₹ per effort-week = the bet's modelled contribution to cash collected × confidence ÷ person-weeks; rank follows the score. Contributions come from the plan model, adding bets in rank order, so they sum exactly to the target. Payment terms multiply every deal the other bets create (overlap +{L(sb['overlap_inr'])} base), and that is counted once.</div>
@@ -169,6 +181,7 @@ sig_rows = "".join(
     for b in order)
 s3 = f"""
 <section class="slide">
+  {LINKS}
   <div class="kicker">How we will know what is working · season {BETS['season']['start']} to festival {BETS['season']['event']}</div>
   <h1>Each bet has one leading signal, a check date, and a pre-agreed scale / change / stop action</h1>
   <div class="sub">Signals are read weekly; the decision is taken on the check date, early enough to move effort before new deals stop opening (about 31 Mar). Cash collected is reviewed weekly against the {L(BASE['collected_pre_event_inr'])} target.</div>
