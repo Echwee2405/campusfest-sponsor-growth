@@ -5,7 +5,7 @@
 | Deliverable | Where |
 |---|---|
 | 3-slide strategy | [strategy/Strategy.pdf](strategy/Strategy.pdf) |
-| Working product (dashboard, campaign and task management, AI analyst) | Hosted link: *to be added* · run locally below |
+| Working product (dashboard, campaign and task management, AI analyst) | Hosted link: **https://campusfest-sponsor-growth.vercel.app** · run locally below |
 | Demo video (4 min, captioned) | [demo/Sponsor-Growth-Center-demo.mp4](demo/Sponsor-Growth-Center-demo.mp4) |
 
 **Decision:** aim for **₹25.1L cash collected before the festival** (base), with a **₹36.1L stretch**. In 2025, ₹20.0L of cash deals was reported and nothing records the cash actually received. The plan targets cash in the bank and moves effort to the channels that produced every 2025 deal.
@@ -16,7 +16,7 @@
 
 | Who | How |
 |---|---|
-| Anyone | Open the hosted link (no install). Use **Data → Reset everything** to start clean. |
+| Anyone | Open https://campusfest-sponsor-growth.vercel.app (no install). Use **Data → Reset everything** to start clean. |
 | Windows | Install [Node.js 20+](https://nodejs.org), then double-click **`start.cmd`**. |
 | macOS / Linux | Install Node.js 20+, then run `./start.sh`. |
 | Docker | `docker compose up --build`, then open http://localhost:3000. |
