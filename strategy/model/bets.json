@@ -215,7 +215,7 @@
       "id": "tiers",
       "name": "Tiered packages with activation proof",
       "concept": "Replace one-size proposals with three tiers (category, associate, title) and a post-event activation report, to lift deal size and renewal value.",
-      "evidence": "2025 cash deals ranged ₹35k-₹2L with mean ₹1.0L (Sourced). No uplift evidence for tiers was found (vendor guidance only); stretch case only.",
+      "evidence": "2025 cash deals ranged ₹50k-₹2L with mean ₹1.0L (Sourced). No uplift evidence for tiers was found (vendor guidance only); stretch case only.",
       "levers": {
         "base": {},
         "stretch": {
@@ -258,7 +258,7 @@
         "effort_weeks": 2
       },
       "pitch": "Three tiers (category, associate, title) plus a post-event activation report, to lift deal size and renewal value.",
-      "proof": "2025 cash deals ₹35k-₹2L, mean ₹1.0L (S); no uplift evidence found, so stretch only."
+      "proof": "2025 cash deals ₹50k-₹2L, mean ₹1.0L (S); no uplift evidence found, so stretch only."
     }
   ],
   "deprioritized": [
