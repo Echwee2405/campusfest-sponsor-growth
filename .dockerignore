@@ -1,0 +1,8 @@
+**/node_modules
+**/.next
+**/.data
+app/seed
+.env
+.env.*
+**/__pycache__
+tests/copilot-live/transcript.md

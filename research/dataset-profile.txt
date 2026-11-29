@@ -1,0 +1,220 @@
+                                   0
+event_name           CampusFest 2025
+history_start    2025-01-15 00:00:00
+history_end      2025-04-20 00:00:00
+event_starts_at  2025-04-12 10:00:00
+event_ends_at    2025-04-13 20:00:00
+timezone                Asia/Kolkata
+currency                         INR
+fictional                       True
+                                               0                     1
+effective_at                 2025-01-15 09:00:00   2025-03-15 09:00:00
+qualified_brands_goal                         40                    55
+confirmed_partnerships_goal                   20                    28
+target_version               Sponsor launch plan  Sponsor revised plan
+                campaign_name       channel                                                    objective                                                 audience    planned_start_at      planned_end_at
+0       Brand Discovery Email         email            Start conversations with relevant consumer brands               Uncontacted consumer-brand marketing teams 2025-01-20 09:00:00 2025-04-10 18:00:00
+1  Warm Partner Introductions  introduction  Convert trusted introductions into qualified sponsor con...        Brands introduced by alumni and existing partners 2025-01-20 09:00:00 2025-04-10 18:00:00
+2       Brand Leader LinkedIn      linkedin      Reach partnership decision makers and validate interest                       Marketing and partnerships leaders 2025-01-20 09:00:00 2025-04-10 18:00:00
+3       Partner Interest Form   web_inbound                         Qualify inbound sponsorship requests              Brands submitting the festival partner form 2025-01-20 09:00:00 2025-04-10 18:00:00
+4   Creator Network Referrals  introduction           Find relevant brands through creator relationships       Brands referred by creators and community partners 2025-01-20 09:00:00 2025-04-10 18:00:00
+5   Past Conversation Revival         email                        Restart dormant sponsor conversations  Previously researched brands without a current response 2025-01-20 09:00:00 2025-04-10 18:00:00
+(953, 15) 950
+['brand_name', 'contact_name', 'campaign_name', 'channel', 'event_type', 'outcome', 'summary', 'occurred_at', 'interaction_id', 'attempt_id', 'origin_interaction_id', 'brand_id', 'contact_id', 'sponsor_campaign_id', 'owner_id']
+event_type
+outreach_sent            323
+delivered                322
+replied                  131
+meeting_held              60
+meeting_booked            60
+introduction_received     32
+web_inbound               18
+opt_out                    7
+Name: count, dtype: int64
+outcome
+sent                  323
+delivered             322
+positive               79
+scheduled              60
+attended               60
+neutral                44
+introduced             32
+interest_submitted     18
+not_interested          7
+do_not_contact          7
+wrong_contact           1
+Name: count, dtype: int64
+channel
+email           621
+linkedin        162
+introduction    108
+web_inbound      62
+Name: count, dtype: int64
+(434, 8) 433
+qualification_status
+unreviewed     180
+engaged        109
+dormant         63
+qualified       61
+unqualified     21
+Name: count, dtype: int64
+qualification_status
+dormant        63
+qualified      60
+engaged        28
+unqualified    21
+unreviewed      8
+Name: count, dtype: int64
+(230, 11) 228
+stage
+partner_confirmed    24
+negotiating           8
+lost                  7
+contacted             6
+prospecting           6
+proposal_sent         6
+withdrawn             1
+Name: count, dtype: int64
+confirmed sum 2240000 proposed open count        34.000000
+mean      67647.058824
+std       35913.095740
+min       25000.000000
+25%       40000.000000
+50%       55000.000000
+75%       90000.000000
+max      125000.000000
+Name: proposed_value_inr, dtype: float64
+                        brand_name  confirmed_value_inr  proposed_value_inr
+opportunity_id                                                             
+O001                        Beardo               200000              200000
+O003                 Juniper Foods               120000              120000
+O004               Mosaic Mobility               150000              150000
+O005              Harbor Beverages               100000              100000
+O007                 Maple Devices                90000               90000
+O008                  Aster Pantry                50000               50000
+O009                  Aster Studio                65000               65000
+O010                 Aster Devices                80000               80000
+O011                  Aster Active                95000               95000
+O012                Aster Learning               110000              110000
+O013                  Aster Living               125000              125000
+O014              Aster Collective                90000               90000
+O015                Aster Wellness               105000              105000
+O016                 Aster Threads                50000               50000
+O017                   Aster Works                65000               65000
+O018                Bramble Pantry                80000               80000
+O019                Bramble Studio                95000               95000
+O020               Bramble Devices               110000              110000
+O021                Bramble Active               125000              125000
+O022              Bramble Learning                90000               90000
+O023                Bramble Living               105000              105000
+O024            Bramble Collective                35000               35000
+O025              Bramble Wellness                45000               45000
+O026               Bramble Threads                60000               60000
+industry
+Food and beverage    37
+Consumer products    36
+Mobility             36
+Education            35
+Media                35
+Personal care         1
+Name: count, dtype: int64
+        brand_name attendee_campaign_name                                              activation_note
+0           Beardo       Creator Partners  Sponsor-supported attendee campaign activation. This lin...
+1  Mosaic Mobility   College Partnerships  Sponsor-supported attendee campaign activation. This lin...
+2    Maple Devices       Community Groups  Sponsor-supported attendee campaign activation. This lin...
+originating_campaign_name
+Brand Leader LinkedIn         12
+Brand Discovery Email         11
+Past Conversation Revival     10
+Creator Network Referrals      9
+Warm Partner Introductions     9
+Partner Interest Form          7
+Name: count, dtype: int64
+                       source_table                        field                                                                                                                                                                    meaning
+0                         event.csv                   event_name                                                                                                                                              Fictional event display name.
+1                         event.csv                history_start                                                                                                                                               First covered snapshot date.
+2                         event.csv                  history_end                                                                                                                                                Last covered snapshot date.
+3                         event.csv              event_starts_at                                                                                                                                    Planned event opening timestamp in IST.
+4                         event.csv                event_ends_at                                                                                                                                    Planned event closing timestamp in IST.
+5                         event.csv                     timezone                                                                                                                                       Timezone for selected-day snapshots.
+6                         event.csv                     currency                                                                                                             Currency used for marketing spend and reported sponsor values.
+7                         event.csv                    fictional                                                                                                                                          All source records are synthetic.
+8                       targets.csv                 effective_at                                                                                                           This full version of the targets takes effect at this timestamp.
+9                       targets.csv        qualified_brands_goal                                                                                                                     Target brands whose latest qualification is qualified.
+10                      targets.csv  confirmed_partnerships_goal                                                                                                              Target opportunities whose latest stage is partner_confirmed.
+11                      targets.csv               target_version                                                                                                                                  Readable label for the dated target plan.
+12                       brands.csv                   brand_name                                                                                     Readable fictional brand label. Join with brand_id, since labels are not primary keys.
+13                       brands.csv                     industry                                                                                                                            Broad business category of the fictional brand.
+14                       brands.csv                   owner_name                                                                                                                     Readable name of the responsible festival team member.
+15                       brands.csv                   created_at                                                                                                      First existence of this static source record, in ISO 8601 India time.
+16                       brands.csv                     brand_id                                                                                         Stable sponsor brand identity; shared across contacts, outreach and opportunities.
+17                       brands.csv                     owner_id                                                                                    Stable team identity; readable owner_name is supplied in the same row where applicable.
+18                     contacts.csv                 contact_name                                                                            Readable fictional person name. People with the same name may have different contact_id values.
+19                     contacts.csv                    job_title                                                                                                                                       Fictional contact role at the brand.
+20                     contacts.csv                   brand_name                                                                                     Readable fictional brand label. Join with brand_id, since labels are not primary keys.
+21                     contacts.csv                   created_at                                                                                                      First existence of this static source record, in ISO 8601 India time.
+22                     contacts.csv                   contact_id                                                                                                                 Stable person identity. One brand can have several people.
+23                     contacts.csv                     brand_id                                                                                         Stable sponsor brand identity; shared across contacts, outreach and opportunities.
+24            sponsor_campaigns.csv                campaign_name                                                                                                                           Readable sponsorship acquisition campaign label.
+25            sponsor_campaigns.csv                      channel                                                                                                         Acquisition channel: email, linkedin, introduction or web_inbound.
+26            sponsor_campaigns.csv                    objective                                                                                                                                 Business aim of this acquisition campaign.
+27            sponsor_campaigns.csv                     audience                                                                                                                                        Intended audience for the campaign.
+28            sponsor_campaigns.csv                   owner_name                                                                                                                     Readable name of the responsible festival team member.
+29            sponsor_campaigns.csv             planned_start_at                                                                                                     Planned start time, not evidence that an outreach or outcome occurred.
+30            sponsor_campaigns.csv               planned_end_at                                                                                                                                   Planned end time, not a realized result.
+31            sponsor_campaigns.csv                   created_at                                                                                                      First existence of this static source record, in ISO 8601 India time.
+32            sponsor_campaigns.csv          sponsor_campaign_id                                                                         Stable sponsorship acquisition campaign identity (SC prefix); distinct from attendee campaign IDs.
+33            sponsor_campaigns.csv                     owner_id                                                                                    Stable team identity; readable owner_name is supplied in the same row where applicable.
+34         sponsor_interactions.csv                   brand_name                                                                                     Readable fictional brand label. Join with brand_id, since labels are not primary keys.
+35         sponsor_interactions.csv                 contact_name                                                                            Readable fictional person name. People with the same name may have different contact_id values.
+36         sponsor_interactions.csv                campaign_name                                                                                                                           Readable sponsorship acquisition campaign label.
+37         sponsor_interactions.csv                      channel                                                                                                         Acquisition channel: email, linkedin, introduction or web_inbound.
+38         sponsor_interactions.csv                   event_type                                                 One event: outreach_sent, delivered, replied, meeting_booked, meeting_held, opt_out, introduction_received or web_inbound.
+39         sponsor_interactions.csv                      outcome  Recorded result: sent/delivered; replied classification positive/neutral/not_interested/wrong_contact; scheduled/attended; do_not_contact; introduced/interest_submitted.
+40         sponsor_interactions.csv                      summary                                                                                                         Fictional source note describing the observed event and its limit.
+41         sponsor_interactions.csv                  occurred_at                                                                                       Actual event timestamp in ISO 8601 India time. Include only when <= selected cutoff.
+42         sponsor_interactions.csv               interaction_id                                                                                              Stable event identity. Identical copies with this same ID are import retries.
+43         sponsor_interactions.csv                   attempt_id                                                                                One source touch/attempt and its follow-on events. A repeat outreach uses a new attempt ID.
+44         sponsor_interactions.csv        origin_interaction_id                                                                 ID of the root source-touch event for a delivery/response/meeting/opt-out. Blank on the root event itself.
+45         sponsor_interactions.csv                     brand_id                                                                                         Stable sponsor brand identity; shared across contacts, outreach and opportunities.
+46         sponsor_interactions.csv                   contact_id                                                                                                                 Stable person identity. One brand can have several people.
+47         sponsor_interactions.csv          sponsor_campaign_id                                                                         Stable sponsorship acquisition campaign identity (SC prefix); distinct from attendee campaign IDs.
+48         sponsor_interactions.csv                     owner_id                                                                                    Stable team identity; readable owner_name is supplied in the same row where applicable.
+49  brand_qualification_history.csv                   brand_name                                                                                     Readable fictional brand label. Join with brand_id, since labels are not primary keys.
+50  brand_qualification_history.csv         qualification_status                                                                      Current assessed brand state at effective_at: unreviewed, engaged, qualified, unqualified or dormant.
+51  brand_qualification_history.csv                       reason                                                                           Source explanation of the assessment; contact interest alone need not imply brand qualification.
+52  brand_qualification_history.csv         source_campaign_name                                                                                                      Readable label for the acquisition source underlying this assessment.
+53  brand_qualification_history.csv                 effective_at                                                 When this full-state version became effective. Use latest version <= selected India end-of-day; do not sum history states.
+54  brand_qualification_history.csv                   history_id                                                                                             Stable version identity. Same ID with an identical payload is an import retry.
+55  brand_qualification_history.csv                     brand_id                                                                                         Stable sponsor brand identity; shared across contacts, outreach and opportunities.
+56  brand_qualification_history.csv          sponsor_campaign_id                                                                         Stable sponsorship acquisition campaign identity (SC prefix); distinct from attendee campaign IDs.
+57                opportunities.csv             opportunity_name                                                                                               Readable opportunity label. A brand may have several distinct opportunities.
+58                opportunities.csv                   brand_name                                                                                     Readable fictional brand label. Join with brand_id, since labels are not primary keys.
+59                opportunities.csv         primary_contact_name                                                                                                   Readable label for the primary contact attached at opportunity creation.
+60                opportunities.csv    originating_campaign_name                                                          Acquisition campaign recorded as the source at opportunity creation; later channel overlap does not overwrite it.
+61                opportunities.csv                 support_type                                                                                    Proposed sponsorship consideration: cash or in_kind. This is not bank-receipt evidence.
+62                opportunities.csv                   created_at                                                                                                      First existence of this static source record, in ISO 8601 India time.
+63                opportunities.csv               opportunity_id                                                                                                     Stable identity of one potential partnership, distinct from the brand.
+64                opportunities.csv                     brand_id                                                                                         Stable sponsor brand identity; shared across contacts, outreach and opportunities.
+65                opportunities.csv           primary_contact_id                                                                                           Stable person ID for the opportunity primary contact; joins contacts.contact_id.
+66                opportunities.csv          sponsor_campaign_id                                                                         Stable sponsorship acquisition campaign identity (SC prefix); distinct from attendee campaign IDs.
+67          opportunity_history.csv             opportunity_name                                                                                               Readable opportunity label. A brand may have several distinct opportunities.
+68          opportunity_history.csv                   brand_name                                                                                     Readable fictional brand label. Join with brand_id, since labels are not primary keys.
+69          opportunity_history.csv                        stage                                                    Full-state opportunity stage: prospecting, contacted, proposal_sent, negotiating, partner_confirmed, lost or withdrawn.
+70          opportunity_history.csv           proposed_value_inr                               Optional face-value estimate in whole INR for this opportunity, including agreed in-kind value where relevant. No tax or cash receipt model.
+71          opportunity_history.csv          confirmed_value_inr                                                   Optional simple confirmed partnership value at this version. Zero unless stage is partner_confirmed; not cash collected.
+72          opportunity_history.csv                   owner_name                                                                                                                     Readable name of the responsible festival team member.
+73          opportunity_history.csv                 effective_at                                                 When this full-state version became effective. Use latest version <= selected India end-of-day; do not sum history states.
+74          opportunity_history.csv                   history_id                                                                                             Stable version identity. Same ID with an identical payload is an import retry.
+75          opportunity_history.csv               opportunity_id                                                                                                     Stable identity of one potential partnership, distinct from the brand.
+76          opportunity_history.csv                     brand_id                                                                                         Stable sponsor brand identity; shared across contacts, outreach and opportunities.
+77          opportunity_history.csv                     owner_id                                                                                    Stable team identity; readable owner_name is supplied in the same row where applicable.
+78          sponsor_activations.csv                   brand_name                                                                                     Readable fictional brand label. Join with brand_id, since labels are not primary keys.
+79          sponsor_activations.csv             opportunity_name                                                                                               Readable opportunity label. A brand may have several distinct opportunities.
+80          sponsor_activations.csv       attendee_campaign_name                                                                                           Readable attendee acquisition campaign label from the separate attendee dataset.
+81          sponsor_activations.csv              activation_note                                                                                   Source description of the sponsor-to-attendee-campaign association and its causal limit.
+82          sponsor_activations.csv                    linked_at                                                                                                  When the activation association became effective, in ISO 8601 India time.
+83          sponsor_activations.csv                activation_id                                                                                                                         Stable identity of this cross-dataset association.
+84          sponsor_activations.csv                     brand_id                                                                                         Stable sponsor brand identity; shared across contacts, outreach and opportunities.
+85          sponsor_activations.csv               opportunity_id                                                                                                     Stable identity of one potential partnership, distinct from the brand.
+86          sponsor_activations.csv         attendee_campaign_id                                                                                              Stable C-prefixed campaign identity to join the attendee acquisition dataset.

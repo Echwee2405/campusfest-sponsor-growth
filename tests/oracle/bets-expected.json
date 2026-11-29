@@ -1,0 +1,99 @@
+{
+ "framework": "Expected rupees per effort-week = model contribution to cash collected (standalone, base case; stretch case for stretch-only bets) x confidence / effort in person-weeks. Rank follows the score.",
+ "ranking": [
+  "backlog",
+  "terms",
+  "renewal",
+  "tiers",
+  "referral"
+ ],
+ "scores_inr_per_week": {
+  "renewal": 107600,
+  "backlog": 142333,
+  "referral": 15300,
+  "terms": 120000,
+  "tiers": 17000
+ },
+ "scenarios": {
+  "base": {
+   "baseline_collected_inr": 1119000.0,
+   "baseline_reported_inr": 1599000.0,
+   "baseline_net_signed": 19.3,
+   "target_collected_inr": 2506000.0,
+   "waterfall": [
+    {
+     "id": "backlog",
+     "inr": 305000.0
+    },
+    {
+     "id": "terms",
+     "inr": 306000.0
+    },
+    {
+     "id": "renewal",
+     "inr": 652000.0
+    },
+    {
+     "id": "tiers",
+     "inr": 0.0
+    },
+    {
+     "id": "referral",
+     "inr": 124000.0
+    }
+   ],
+   "unexplained_inr": 0.0,
+   "standalone": {
+    "renewal": 538000.0,
+    "backlog": 305000.0,
+    "referral": 102000.0,
+    "terms": 240000.0,
+    "tiers": 0.0
+   },
+   "standalone_sum_inr": 1185000.0,
+   "combined_inr": 1387000.0,
+   "overlap_inr": 202000.0
+  },
+  "stretch": {
+   "baseline_collected_inr": 1119000.0,
+   "baseline_reported_inr": 1599000.0,
+   "baseline_net_signed": 19.3,
+   "target_collected_inr": 3610000.0,
+   "waterfall": [
+    {
+     "id": "backlog",
+     "inr": 305000.0
+    },
+    {
+     "id": "terms",
+     "inr": 448000.0
+    },
+    {
+     "id": "renewal",
+     "inr": 883000.0
+    },
+    {
+     "id": "tiers",
+     "inr": 280000.0
+    },
+    {
+     "id": "referral",
+     "inr": 575000.0
+    }
+   ],
+   "unexplained_inr": 0.0,
+   "standalone": {
+    "renewal": 672000.0,
+    "backlog": 305000.0,
+    "referral": 407000.0,
+    "terms": 352000.0,
+    "tiers": 85000.0
+   },
+   "standalone_sum_inr": 1821000.0,
+   "combined_inr": 2491000.0,
+   "overlap_inr": 670000.0
+  }
+ },
+ "budget_allocated_inr": 150000,
+ "budget_total_inr": 150000
+}

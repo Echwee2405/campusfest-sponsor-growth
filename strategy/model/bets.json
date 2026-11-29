@@ -1,0 +1,309 @@
+{
+  "_note": "Slide 2-3 inputs. Bets map to plan-model levers in params.json, so contributions come from the model. Lever values starting with '+' add to the running value. Confidence, effort and budgets are planning judgements (Assumed). Run bets.py.",
+  "season": {
+    "start": "2026-12-07",
+    "event": "2027-04-10",
+    "budget_total_inr": 150000,
+    "budget_label": "Assumed: sponsorship-team operating budget (the workbook has no spend data)"
+  },
+  "baseline": {
+    "_why": "Repeat the 2025 motion with next-edition close haircut: no renewal desk, 2025 warm intake, full cold volume, no advance at signing.",
+    "renewal_rate": 0,
+    "renewal_value_uplift": 1.0,
+    "new_warm_brands": 44,
+    "cold_brands": 141,
+    "advance_share": 0,
+    "balance_collected_pre_event": 0.7
+  },
+  "bets": [
+    {
+      "id": "renewal",
+      "name": "Renewal desk for 2025 partners",
+      "concept": "Offer all 20 cash partners a renewal in Dec-Jan with a results pack (activation and audience proof) and an early-signing price lock. Renewals need no sourcing and close earliest, which leaves time to collect cash.",
+      "evidence": "20 confirmed cash partners in 2025 (Sourced). No renewal motion existed in the data. Renewal rate itself is unverified (no benchmark found).",
+      "levers": {
+        "base": {
+          "renewal_rate": 0.4
+        },
+        "stretch": {
+          "renewal_rate": 0.5
+        }
+      },
+      "owner": "Riya Kapoor",
+      "timeline": "Packs out 7 Dec; decisions by 15 Feb 2027",
+      "budget_inr": 30000,
+      "budget_use": "Results packs, partner meetings",
+      "kpis": [
+        "Renewal meetings booked",
+        "Renewals signed",
+        "Renewal value vs 2025"
+      ],
+      "test": "All 20 partners get the offer; compare early-lock vs standard pricing across two matched halves (by 2025 deal size).",
+      "critical_variable": "Share of 2025 partners who renew",
+      "risk": "2025 partners judge the festival on outcomes we cannot yet prove",
+      "signal": {
+        "metric": "Renewals signed (of 20)",
+        "check_date": "2027-02-15",
+        "scale": ">= 8",
+        "change": "4-7",
+        "stop": "< 4",
+        "scale_action": "Upsell tiers to renewing partners; extend desk to in-kind partners",
+        "change_action": "Add the price lock to all; CEO/faculty call for undecided partners",
+        "stop_action": "Move desk hours to the referral engine; ask lapsed partners for referrals instead",
+        "rule": {
+          "unit": "count",
+          "scale_at": 8,
+          "change_at": 4,
+          "direction": "higher_is_better"
+        }
+      },
+      "score_inputs": {
+        "confidence": 0.6,
+        "effort_weeks": 3
+      },
+      "pitch": "Offer all 20 cash partners renewal in Dec-Jan with a results pack and early-signing price lock; earliest to close and to pay.",
+      "proof": "20 cash partners in 2025 (S); no renewal motion existed; renewal rate unbenchmarked."
+    },
+    {
+      "id": "backlog",
+      "name": "Re-open the qualified warm backlog",
+      "concept": "Pitch the 12 warm-sourced brands that were qualified in 2025 but never received a proposal, and adopt a rule: every qualified brand gets an opportunity within 7 days.",
+      "evidence": "12 of 18 qualified-without-opportunity brands came from creator referrals or the inbound form (Sourced). Every 2025 confirmed brand was qualified first (24/24, Sourced).",
+      "levers": {
+        "base": {
+          "new_warm_brands": "+12"
+        },
+        "stretch": {
+          "new_warm_brands": "+12"
+        }
+      },
+      "owner": "Meera Iyer",
+      "timeline": "Pitches 7 Dec-31 Jan 2027",
+      "budget_inr": 10000,
+      "budget_use": "Tailored proposals",
+      "kpis": [
+        "Opportunities opened from the 12",
+        "Days from qualified to opportunity",
+        "Confirmed from backlog"
+      ],
+      "test": "All 12 pitched (too few to hold out); track conversion against the 2025 warm rate of 57% brand to opportunity.",
+      "critical_variable": "Whether last year's qualified interest still holds",
+      "risk": "Brand budgets or contacts changed since 2025",
+      "signal": {
+        "metric": "Opportunities opened from the 12 backlog brands",
+        "check_date": "2027-01-31",
+        "scale": ">= 7",
+        "change": "4-6",
+        "stop": "< 4",
+        "scale_action": "Apply the 7-day rule to all new qualified brands; mine 2025 'engaged' brands next",
+        "change_action": "Re-qualify with a new contact; offer a smaller entry package",
+        "stop_action": "Close the backlog list; treat as cold",
+        "rule": {
+          "unit": "count",
+          "scale_at": 7,
+          "change_at": 4,
+          "direction": "higher_is_better"
+        }
+      },
+      "score_inputs": {
+        "confidence": 0.7,
+        "effort_weeks": 1.5
+      },
+      "pitch": "Pitch the 12 warm brands qualified in 2025 but never proposed to; rule: proposal within 7 days of qualifying.",
+      "proof": "12 warm qualified brands had no opportunity (S); all 24 wins were qualified first (S)."
+    },
+    {
+      "id": "referral",
+      "name": "Structured referral engine",
+      "concept": "Turn the channels that produced every 2025 deal into a weekly system: referral asks to partners, creators and alumni, with a thank-you reward on signed referrals, and keep intake running through March (it fell to 1-2 a week in late March 2025).",
+      "evidence": "Warm channels: 24 of 25 opportunities confirmed vs 0 of 33 cold (Sourced). Warm intake about 5 brands/week, then 2 and 1 in the last two weeks (Sourced).",
+      "levers": {
+        "base": {
+          "new_warm_brands": "+4"
+        },
+        "stretch": {
+          "new_warm_brands": "+16"
+        }
+      },
+      "owner": "Nisha Rao",
+      "timeline": "Weekly from 7 Dec 2026 to 21 Mar 2027",
+      "budget_inr": 50000,
+      "budget_use": "Referral rewards on signed deals, one alumni/creator evening",
+      "kpis": [
+        "New warm brands per week",
+        "Warm brand to opportunity rate",
+        "Referral source mix"
+      ],
+      "test": "Alternate reward vs no-reward asks by week (stepped design); compare intake per ask.",
+      "critical_variable": "Warm intake per week",
+      "risk": "Referral sources tire, or quality falls as volume rises",
+      "signal": {
+        "metric": "New warm brands per week (4-week average)",
+        "check_date": "2027-02-28",
+        "scale": ">= 6",
+        "change": "4-5",
+        "stop": "< 4 for 3 weeks",
+        "scale_action": "Add creator and agency partners as referral sources; raise reward for top referrers",
+        "change_action": "Narrow asks to partners whose referrals converted; refresh the ask",
+        "stop_action": "Pause rewards; shift effort to renewals and backlog",
+        "rule": {
+          "unit": "per_week",
+          "scale_at": 6,
+          "change_at": 4,
+          "direction": "higher_is_better"
+        },
+        "guardrail": "Stop rule needs 3 consecutive weeks below 4."
+      },
+      "score_inputs": {
+        "confidence": 0.6,
+        "effort_weeks": 4
+      },
+      "pitch": "Weekly referral asks to partners, creators, alumni with a reward on signed referrals; keep intake running to March.",
+      "proof": "Warm: 24/25 opportunities won vs 0/33 cold (S); intake fell from ~5/week to 1-2 in late March (S)."
+    },
+    {
+      "id": "terms",
+      "name": "Cash-at-signing payment terms",
+      "concept": "Make 'confirmed' mean cash: 50% at signing, balance due 14 days before the festival; 100% upfront for deals up to ₹75k. Invoice the day of signing; weekly collection review.",
+      "evidence": "One 2025 deal (₹80k) was confirmed then withdrawn (Sourced). No payment-term or collection data exists; terms are a policy choice.",
+      "levers": {
+        "base": {
+          "advance_share": 0.5
+        },
+        "stretch": {
+          "advance_share": 0.6,
+          "balance_collected_pre_event": 0.8
+        }
+      },
+      "owner": "Riya Kapoor",
+      "timeline": "New contract from 7 Dec 2026; reviews weekly",
+      "budget_inr": 10000,
+      "budget_use": "Contract template and invoicing setup",
+      "kpis": [
+        "Share of signed value received within 14 days",
+        "Days signing to first payment",
+        "Close rate vs 2025 (guardrail)"
+      ],
+      "test": "Before/after on close rate; if close rate drops, test 25% vs 50% advance on alternating proposals.",
+      "critical_variable": "Advance paid within 14 days of signing",
+      "risk": "Upfront terms slow or lose deals",
+      "signal": {
+        "metric": "Share of signed cash value received within 14 days",
+        "check_date": "2027-02-15",
+        "scale": ">= 50%",
+        "change": "30-49%",
+        "stop": "< 30% or close rate down > 15 pp",
+        "scale_action": "Extend 100%-upfront to deals up to ₹1L",
+        "change_action": "Offer a milestone split (30/40/30)",
+        "stop_action": "Revert to 25% advance; keep invoicing at signing",
+        "rule": {
+          "unit": "percent",
+          "scale_at": 50,
+          "change_at": 30,
+          "direction": "higher_is_better"
+        },
+        "guardrail": "Stop also if close rate falls more than 15 pp below 2025 (96% warm)."
+      },
+      "score_inputs": {
+        "confidence": 0.5,
+        "effort_weeks": 1
+      },
+      "pitch": "50% at signing, balance 14 days pre-event, 100% upfront up to ₹75k; invoice on signing.",
+      "proof": "₹80k deal confirmed then withdrawn (S); no payment data, so terms are a policy lever."
+    },
+    {
+      "id": "tiers",
+      "name": "Tiered packages with activation proof",
+      "concept": "Replace one-size proposals with three tiers (category, associate, title) and a post-event activation report, to lift deal size and renewal value.",
+      "evidence": "2025 cash deals ranged ₹35k-₹2L with mean ₹1.0L (Sourced). No uplift evidence for tiers was found (vendor guidance only); stretch case only.",
+      "levers": {
+        "base": {},
+        "stretch": {
+          "avg_cash_deal_inr": 105000,
+          "renewal_value_uplift": 1.1,
+          "warm_opp_to_close": 0.82
+        }
+      },
+      "owner": "Nisha Rao",
+      "timeline": "Packages ready 15 Dec; read deal sizes by 28 Feb 2027",
+      "budget_inr": 35000,
+      "budget_use": "Package design, activation measurement",
+      "kpis": [
+        "Average signed cash deal",
+        "Tier mix",
+        "Close rate (guardrail)"
+      ],
+      "test": "Alternate tiered vs flat proposals for new warm brands; compare deal size and close rate.",
+      "critical_variable": "Average signed cash deal",
+      "risk": "Tiers anchor buyers low, or slow decisions",
+      "signal": {
+        "metric": "Average signed cash deal",
+        "check_date": "2027-02-28",
+        "scale": ">= ₹1.05L",
+        "change": "₹0.95L-₹1.05L",
+        "stop": "< ₹0.95L or close rate down > 10 pp",
+        "scale_action": "Make tiers the default; add category exclusivity at the top tier",
+        "change_action": "Re-price the middle tier; simplify to two tiers",
+        "stop_action": "Return to flat pricing with the activation report as an add-on",
+        "rule": {
+          "unit": "inr",
+          "scale_at": 105000,
+          "change_at": 95000,
+          "direction": "higher_is_better"
+        },
+        "guardrail": "Stop also if close rate falls more than 10 pp."
+      },
+      "score_inputs": {
+        "confidence": 0.4,
+        "effort_weeks": 2
+      },
+      "pitch": "Three tiers (category, associate, title) plus a post-event activation report, to lift deal size and renewal value.",
+      "proof": "2025 cash deals ₹35k-₹2L, mean ₹1.0L (S); no uplift evidence found, so stretch only."
+    }
+  ],
+  "deprioritized": [
+    {
+      "name": "Cold outreach as a gated test (60 brands, down from 141)",
+      "decision": "Deprioritize",
+      "budget_inr": 15000,
+      "why": "0 of 33 cold opportunities confirmed in 2025 (Sourced). Kept small with a qualification gate; scale only if 3+ proposals by 15 Feb 2027, else stop.",
+      "signal": {
+        "metric": "Cold proposals sent (of 60 brands)",
+        "check_date": "2027-02-15",
+        "rule": {
+          "unit": "count",
+          "scale_at": 3,
+          "change_at": 1,
+          "direction": "higher_is_better"
+        },
+        "scale_action": "Keep the gated cold test running",
+        "change_action": "Tighten the qualification gate",
+        "stop_action": "Stop cold outreach"
+      },
+      "why_short": "0/33 cold opportunities won in 2025 (S). Kept to 60 brands behind a qualification gate; continue only if 3+ proposals by 15 Feb 2027."
+    }
+  ],
+  "rejected": [
+    {
+      "name": "Scale cold email volume",
+      "why": "224 attempts produced 7 meetings and no deals in 2025 (Sourced). More volume buys more of a channel that did not convert.",
+      "why_short": "224 attempts, 7 meetings, 0 deals (S)."
+    },
+    {
+      "name": "Hire a fourth deal owner",
+      "why": "Base uses 56 of 75 opportunity slots (Assumed capacity); capacity is not the constraint, warm intake is.",
+      "why_short": "Capacity is not binding: base uses 56 of 75 slots."
+    },
+    {
+      "name": "Early-payment discounts",
+      "why": "Cuts deal value to buy timing that payment terms can secure at no cost; revisit only if the terms bet fails.",
+      "why_short": "Gives away value that payment terms secure free."
+    },
+    {
+      "name": "Title-sponsor auction / category exclusivity now",
+      "why": "No evidence of competing demand for one slot in 2025 data; folded into the top tier of bet 5 if tiers work.",
+      "why_short": "No sign of competing demand; revisit inside tiers."
+    }
+  ],
+  "framework": "Expected rupees per effort-week = model contribution to cash collected (standalone, base case; stretch case for stretch-only bets) x confidence / effort in person-weeks. Rank follows the score."
+}

@@ -1,0 +1,42 @@
+{
+ "actual_2025": {
+  "brands": 180,
+  "responded": 109,
+  "opps": 58,
+  "reached_proposal": 46,
+  "confirmed": 24,
+  "cash_deals": 20,
+  "cash_reported": 2000000,
+  "in_kind_reported": 240000
+ },
+ "scenarios": [
+  {
+   "scenario": "base",
+   "prospects": 140,
+   "conversations": 111,
+   "opportunities": 56.0,
+   "proposals": 46.1,
+   "signed": 35.4,
+   "net_signed": 33.9,
+   "reported_cash_inr": 2948000.0,
+   "collected_pre_event_inr": 2506000.0,
+   "capacity_opps": 75,
+   "capacity_used": 0.75,
+   "capacity_binding": false
+  },
+  {
+   "scenario": "stretch",
+   "prospects": 152,
+   "conversations": 123,
+   "opportunities": 64.8,
+   "proposals": 53.5,
+   "signed": 43.7,
+   "net_signed": 41.9,
+   "reported_cash_inr": 3924000.0,
+   "collected_pre_event_inr": 3610000.0,
+   "capacity_opps": 75,
+   "capacity_used": 0.86,
+   "capacity_binding": false
+  }
+ ]
+}

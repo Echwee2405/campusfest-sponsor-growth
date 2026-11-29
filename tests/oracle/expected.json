@@ -1,0 +1,960 @@
+{
+ "workbook": "Sponsor Dataset.xlsx",
+ "snapshots": {
+  "2025-01-14": {
+   "target": null,
+   "funnel": {
+    "brandsInResearch": 0,
+    "brandsReached": 0,
+    "brandsResponded": 0,
+    "brandsPositive": 0,
+    "brandsMet": 0,
+    "brandsQualified": 0,
+    "opportunities": 0,
+    "opportunitiesReachedProposal": 0,
+    "partnershipsConfirmed": 0
+   },
+   "value": {
+    "confirmedCashReportedInr": 0,
+    "confirmedInKindReportedInr": 0,
+    "openCashProposedInr": 0
+   },
+   "qualificationCounts": {},
+   "activity": {
+    "outreachAttempts": 0,
+    "replies": 0,
+    "meetingsHeld": 0,
+    "optOutContacts": 0
+   },
+   "pipelineCounts": {
+    "open": 0,
+    "lost": 0,
+    "withdrawn": 0
+   },
+   "byCampaign": {
+    "SC01": {
+     "outreachAttempts": 0,
+     "brandsReached": 0,
+     "brandsResponded": 0,
+     "brandsMet": 0,
+     "brandsQualified": 0,
+     "opportunities": 0,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC02": {
+     "outreachAttempts": 0,
+     "brandsReached": 0,
+     "brandsResponded": 0,
+     "brandsMet": 0,
+     "brandsQualified": 0,
+     "opportunities": 0,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC03": {
+     "outreachAttempts": 0,
+     "brandsReached": 0,
+     "brandsResponded": 0,
+     "brandsMet": 0,
+     "brandsQualified": 0,
+     "opportunities": 0,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC04": {
+     "outreachAttempts": 0,
+     "brandsReached": 0,
+     "brandsResponded": 0,
+     "brandsMet": 0,
+     "brandsQualified": 0,
+     "opportunities": 0,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC05": {
+     "outreachAttempts": 0,
+     "brandsReached": 0,
+     "brandsResponded": 0,
+     "brandsMet": 0,
+     "brandsQualified": 0,
+     "opportunities": 0,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC06": {
+     "outreachAttempts": 0,
+     "brandsReached": 0,
+     "brandsResponded": 0,
+     "brandsMet": 0,
+     "brandsQualified": 0,
+     "opportunities": 0,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    }
+   },
+   "openDealIds": []
+  },
+  "2025-01-31": {
+   "target": "Sponsor launch plan",
+   "funnel": {
+    "brandsInResearch": 50,
+    "brandsReached": 35,
+    "brandsResponded": 15,
+    "brandsPositive": 12,
+    "brandsMet": 6,
+    "brandsQualified": 9,
+    "opportunities": 5,
+    "opportunitiesReachedProposal": 1,
+    "partnershipsConfirmed": 0
+   },
+   "value": {
+    "confirmedCashReportedInr": 0,
+    "confirmedInKindReportedInr": 0,
+    "openCashProposedInr": 295000
+   },
+   "qualificationCounts": {
+    "unreviewed": 36,
+    "qualified": 9,
+    "engaged": 3,
+    "unqualified": 2
+   },
+   "activity": {
+    "outreachAttempts": 45,
+    "replies": 15,
+    "meetingsHeld": 6,
+    "optOutContacts": 0
+   },
+   "pipelineCounts": {
+    "open": 5,
+    "lost": 0,
+    "withdrawn": 0
+   },
+   "byCampaign": {
+    "SC01": {
+     "outreachAttempts": 32,
+     "brandsReached": 18,
+     "brandsResponded": 4,
+     "brandsMet": 0,
+     "brandsQualified": 0,
+     "opportunities": 2,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC02": {
+     "outreachAttempts": 0,
+     "brandsReached": 1,
+     "brandsResponded": 1,
+     "brandsMet": 0,
+     "brandsQualified": 1,
+     "opportunities": 0,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC03": {
+     "outreachAttempts": 6,
+     "brandsReached": 5,
+     "brandsResponded": 2,
+     "brandsMet": 1,
+     "brandsQualified": 2,
+     "opportunities": 0,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC04": {
+     "outreachAttempts": 0,
+     "brandsReached": 2,
+     "brandsResponded": 2,
+     "brandsMet": 1,
+     "brandsQualified": 1,
+     "opportunities": 0,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC05": {
+     "outreachAttempts": 0,
+     "brandsReached": 4,
+     "brandsResponded": 4,
+     "brandsMet": 3,
+     "brandsQualified": 4,
+     "opportunities": 0,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC06": {
+     "outreachAttempts": 7,
+     "brandsReached": 5,
+     "brandsResponded": 2,
+     "brandsMet": 1,
+     "brandsQualified": 1,
+     "opportunities": 3,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    }
+   },
+   "openDealIds": [
+    "O035",
+    "O036",
+    "O044",
+    "O045",
+    "O053"
+   ]
+  },
+  "2025-02-15": {
+   "target": "Sponsor launch plan",
+   "funnel": {
+    "brandsInResearch": 88,
+    "brandsReached": 73,
+    "brandsResponded": 45,
+    "brandsPositive": 29,
+    "brandsMet": 21,
+    "brandsQualified": 24,
+    "opportunities": 20,
+    "opportunitiesReachedProposal": 9,
+    "partnershipsConfirmed": 2
+   },
+   "value": {
+    "confirmedCashReportedInr": 170000,
+    "confirmedInKindReportedInr": 0,
+    "openCashProposedInr": 1055000
+   },
+   "qualificationCounts": {
+    "unreviewed": 44,
+    "qualified": 24,
+    "engaged": 11,
+    "unqualified": 9
+   },
+   "activity": {
+    "outreachAttempts": 109,
+    "replies": 50,
+    "meetingsHeld": 21,
+    "optOutContacts": 6
+   },
+   "pipelineCounts": {
+    "open": 17,
+    "lost": 1,
+    "withdrawn": 0
+   },
+   "byCampaign": {
+    "SC01": {
+     "outreachAttempts": 74,
+     "brandsReached": 37,
+     "brandsResponded": 15,
+     "brandsMet": 1,
+     "brandsQualified": 2,
+     "opportunities": 3,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC02": {
+     "outreachAttempts": 0,
+     "brandsReached": 3,
+     "brandsResponded": 3,
+     "brandsMet": 2,
+     "brandsQualified": 3,
+     "opportunities": 2,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC03": {
+     "outreachAttempts": 16,
+     "brandsReached": 10,
+     "brandsResponded": 7,
+     "brandsMet": 3,
+     "brandsQualified": 3,
+     "opportunities": 4,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC04": {
+     "outreachAttempts": 0,
+     "brandsReached": 6,
+     "brandsResponded": 6,
+     "brandsMet": 4,
+     "brandsQualified": 4,
+     "opportunities": 1,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC05": {
+     "outreachAttempts": 0,
+     "brandsReached": 8,
+     "brandsResponded": 8,
+     "brandsMet": 6,
+     "brandsQualified": 7,
+     "opportunities": 3,
+     "confirmed": 2,
+     "confirmedCashReportedInr": 170000
+    },
+    "SC06": {
+     "outreachAttempts": 19,
+     "brandsReached": 11,
+     "brandsResponded": 7,
+     "brandsMet": 5,
+     "brandsQualified": 5,
+     "opportunities": 7,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    }
+   },
+   "openDealIds": [
+    "O005",
+    "O006",
+    "O009",
+    "O010",
+    "O011",
+    "O029",
+    "O035",
+    "O036",
+    "O037",
+    "O038",
+    "O045",
+    "O046",
+    "O047",
+    "O053",
+    "O054",
+    "O055",
+    "O056"
+   ]
+  },
+  "2025-03-01": {
+   "target": "Sponsor launch plan",
+   "funnel": {
+    "brandsInResearch": 122,
+    "brandsReached": 113,
+    "brandsResponded": 70,
+    "brandsPositive": 49,
+    "brandsMet": 38,
+    "brandsQualified": 40,
+    "opportunities": 36,
+    "opportunitiesReachedProposal": 22,
+    "partnershipsConfirmed": 10
+   },
+   "value": {
+    "confirmedCashReportedInr": 815000,
+    "confirmedInKindReportedInr": 100000,
+    "openCashProposedInr": 1355000
+   },
+   "qualificationCounts": {
+    "qualified": 40,
+    "unreviewed": 39,
+    "engaged": 16,
+    "dormant": 14,
+    "unqualified": 13
+   },
+   "activity": {
+    "outreachAttempts": 177,
+    "replies": 79,
+    "meetingsHeld": 38,
+    "optOutContacts": 6
+   },
+   "pipelineCounts": {
+    "open": 23,
+    "lost": 3,
+    "withdrawn": 0
+   },
+   "byCampaign": {
+    "SC01": {
+     "outreachAttempts": 121,
+     "brandsReached": 56,
+     "brandsResponded": 20,
+     "brandsMet": 4,
+     "brandsQualified": 4,
+     "opportunities": 8,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC02": {
+     "outreachAttempts": 0,
+     "brandsReached": 5,
+     "brandsResponded": 5,
+     "brandsMet": 5,
+     "brandsQualified": 5,
+     "opportunities": 4,
+     "confirmed": 3,
+     "confirmedCashReportedInr": 205000
+    },
+    "SC03": {
+     "outreachAttempts": 28,
+     "brandsReached": 18,
+     "brandsResponded": 14,
+     "brandsMet": 6,
+     "brandsQualified": 6,
+     "opportunities": 8,
+     "confirmed": 1,
+     "confirmedCashReportedInr": 80000
+    },
+    "SC04": {
+     "outreachAttempts": 0,
+     "brandsReached": 11,
+     "brandsResponded": 11,
+     "brandsMet": 7,
+     "brandsQualified": 8,
+     "opportunities": 4,
+     "confirmed": 2,
+     "confirmedCashReportedInr": 175000
+    },
+    "SC05": {
+     "outreachAttempts": 0,
+     "brandsReached": 12,
+     "brandsResponded": 12,
+     "brandsMet": 10,
+     "brandsQualified": 10,
+     "opportunities": 5,
+     "confirmed": 4,
+     "confirmedCashReportedInr": 355000
+    },
+    "SC06": {
+     "outreachAttempts": 28,
+     "brandsReached": 16,
+     "brandsResponded": 10,
+     "brandsMet": 6,
+     "brandsQualified": 7,
+     "opportunities": 7,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    }
+   },
+   "openDealIds": [
+    "O014",
+    "O015",
+    "O016",
+    "O024",
+    "O027",
+    "O030",
+    "O031",
+    "O035",
+    "O036",
+    "O037",
+    "O038",
+    "O039",
+    "O040",
+    "O045",
+    "O046",
+    "O047",
+    "O048",
+    "O049",
+    "O053",
+    "O055",
+    "O056",
+    "O057",
+    "O058"
+   ]
+  },
+  "2025-03-15": {
+   "target": "Sponsor revised plan",
+   "funnel": {
+    "brandsInResearch": 156,
+    "brandsReached": 152,
+    "brandsResponded": 95,
+    "brandsPositive": 68,
+    "brandsMet": 53,
+    "brandsQualified": 55,
+    "opportunities": 51,
+    "opportunitiesReachedProposal": 35,
+    "partnershipsConfirmed": 17
+   },
+   "value": {
+    "confirmedCashReportedInr": 1325000,
+    "confirmedInKindReportedInr": 180000,
+    "openCashProposedInr": 1830000
+   },
+   "qualificationCounts": {
+    "qualified": 55,
+    "unreviewed": 37,
+    "dormant": 25,
+    "engaged": 23,
+    "unqualified": 16
+   },
+   "activity": {
+    "outreachAttempts": 243,
+    "replies": 112,
+    "meetingsHeld": 53,
+    "optOutContacts": 6
+   },
+   "pipelineCounts": {
+    "open": 30,
+    "lost": 4,
+    "withdrawn": 0
+   },
+   "byCampaign": {
+    "SC01": {
+     "outreachAttempts": 168,
+     "brandsReached": 74,
+     "brandsResponded": 29,
+     "brandsMet": 7,
+     "brandsQualified": 7,
+     "opportunities": 11,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC02": {
+     "outreachAttempts": 0,
+     "brandsReached": 8,
+     "brandsResponded": 8,
+     "brandsMet": 8,
+     "brandsQualified": 8,
+     "opportunities": 7,
+     "confirmed": 6,
+     "confirmedCashReportedInr": 455000
+    },
+    "SC03": {
+     "outreachAttempts": 40,
+     "brandsReached": 28,
+     "brandsResponded": 22,
+     "brandsMet": 8,
+     "brandsQualified": 9,
+     "opportunities": 9,
+     "confirmed": 1,
+     "confirmedCashReportedInr": 80000
+    },
+    "SC04": {
+     "outreachAttempts": 0,
+     "brandsReached": 15,
+     "brandsResponded": 15,
+     "brandsMet": 10,
+     "brandsQualified": 11,
+     "opportunities": 6,
+     "confirmed": 4,
+     "confirmedCashReportedInr": 280000
+    },
+    "SC05": {
+     "outreachAttempts": 0,
+     "brandsReached": 17,
+     "brandsResponded": 16,
+     "brandsMet": 13,
+     "brandsQualified": 13,
+     "opportunities": 8,
+     "confirmed": 6,
+     "confirmedCashReportedInr": 510000
+    },
+    "SC06": {
+     "outreachAttempts": 35,
+     "brandsReached": 18,
+     "brandsResponded": 10,
+     "brandsMet": 7,
+     "brandsQualified": 7,
+     "opportunities": 10,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    }
+   },
+   "openDealIds": [
+    "O018",
+    "O019",
+    "O020",
+    "O021",
+    "O026",
+    "O027",
+    "O028",
+    "O030",
+    "O031",
+    "O032",
+    "O033",
+    "O035",
+    "O036",
+    "O037",
+    "O038",
+    "O040",
+    "O041",
+    "O042",
+    "O045",
+    "O046",
+    "O047",
+    "O048",
+    "O049",
+    "O050",
+    "O051",
+    "O053",
+    "O055",
+    "O056",
+    "O057",
+    "O058"
+   ]
+  },
+  "2025-03-31": {
+   "target": "Sponsor revised plan",
+   "funnel": {
+    "brandsInResearch": 180,
+    "brandsReached": 179,
+    "brandsResponded": 103,
+    "brandsPositive": 74,
+    "brandsMet": 60,
+    "brandsQualified": 60,
+    "opportunities": 58,
+    "opportunitiesReachedProposal": 46,
+    "partnershipsConfirmed": 23
+   },
+   "value": {
+    "confirmedCashReportedInr": 1850000,
+    "confirmedInKindReportedInr": 240000,
+    "openCashProposedInr": 1755000
+   },
+   "qualificationCounts": {
+    "qualified": 60,
+    "dormant": 42,
+    "unreviewed": 35,
+    "engaged": 25,
+    "unqualified": 18
+   },
+   "activity": {
+    "outreachAttempts": 303,
+    "replies": 125,
+    "meetingsHeld": 60,
+    "optOutContacts": 7
+   },
+   "pipelineCounts": {
+    "open": 29,
+    "lost": 5,
+    "withdrawn": 1
+   },
+   "byCampaign": {
+    "SC01": {
+     "outreachAttempts": 209,
+     "brandsReached": 90,
+     "brandsResponded": 30,
+     "brandsMet": 7,
+     "brandsQualified": 7,
+     "opportunities": 11,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC02": {
+     "outreachAttempts": 0,
+     "brandsReached": 8,
+     "brandsResponded": 8,
+     "brandsMet": 8,
+     "brandsQualified": 8,
+     "opportunities": 9,
+     "confirmed": 8,
+     "confirmedCashReportedInr": 640000
+    },
+    "SC03": {
+     "outreachAttempts": 52,
+     "brandsReached": 36,
+     "brandsResponded": 28,
+     "brandsMet": 10,
+     "brandsQualified": 10,
+     "opportunities": 12,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC04": {
+     "outreachAttempts": 0,
+     "brandsReached": 17,
+     "brandsResponded": 17,
+     "brandsMet": 13,
+     "brandsQualified": 13,
+     "opportunities": 7,
+     "confirmed": 6,
+     "confirmedCashReportedInr": 485000
+    },
+    "SC05": {
+     "outreachAttempts": 0,
+     "brandsReached": 19,
+     "brandsResponded": 19,
+     "brandsMet": 15,
+     "brandsQualified": 15,
+     "opportunities": 9,
+     "confirmed": 9,
+     "confirmedCashReportedInr": 725000
+    },
+    "SC06": {
+     "outreachAttempts": 42,
+     "brandsReached": 20,
+     "brandsResponded": 10,
+     "brandsMet": 7,
+     "brandsQualified": 7,
+     "opportunities": 10,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    }
+   },
+   "openDealIds": [
+    "O002",
+    "O004",
+    "O027",
+    "O028",
+    "O030",
+    "O031",
+    "O032",
+    "O033",
+    "O034",
+    "O035",
+    "O036",
+    "O037",
+    "O038",
+    "O040",
+    "O041",
+    "O042",
+    "O043",
+    "O045",
+    "O046",
+    "O047",
+    "O048",
+    "O050",
+    "O051",
+    "O052",
+    "O053",
+    "O055",
+    "O056",
+    "O057",
+    "O058"
+   ]
+  },
+  "2025-04-13": {
+   "target": "Sponsor revised plan",
+   "funnel": {
+    "brandsInResearch": 180,
+    "brandsReached": 180,
+    "brandsResponded": 109,
+    "brandsPositive": 77,
+    "brandsMet": 60,
+    "brandsQualified": 60,
+    "opportunities": 58,
+    "opportunitiesReachedProposal": 46,
+    "partnershipsConfirmed": 24
+   },
+   "value": {
+    "confirmedCashReportedInr": 2000000,
+    "confirmedInKindReportedInr": 240000,
+    "openCashProposedInr": 1440000
+   },
+   "qualificationCounts": {
+    "qualified": 60,
+    "dormant": 55,
+    "engaged": 28,
+    "unqualified": 21,
+    "unreviewed": 16
+   },
+   "activity": {
+    "outreachAttempts": 322,
+    "replies": 131,
+    "meetingsHeld": 60,
+    "optOutContacts": 7
+   },
+   "pipelineCounts": {
+    "open": 26,
+    "lost": 7,
+    "withdrawn": 1
+   },
+   "byCampaign": {
+    "SC01": {
+     "outreachAttempts": 224,
+     "brandsReached": 91,
+     "brandsResponded": 34,
+     "brandsMet": 7,
+     "brandsQualified": 7,
+     "opportunities": 11,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC02": {
+     "outreachAttempts": 0,
+     "brandsReached": 8,
+     "brandsResponded": 8,
+     "brandsMet": 8,
+     "brandsQualified": 8,
+     "opportunities": 9,
+     "confirmed": 8,
+     "confirmedCashReportedInr": 640000
+    },
+    "SC03": {
+     "outreachAttempts": 54,
+     "brandsReached": 37,
+     "brandsResponded": 30,
+     "brandsMet": 10,
+     "brandsQualified": 10,
+     "opportunities": 12,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC04": {
+     "outreachAttempts": 0,
+     "brandsReached": 17,
+     "brandsResponded": 17,
+     "brandsMet": 13,
+     "brandsQualified": 13,
+     "opportunities": 7,
+     "confirmed": 7,
+     "confirmedCashReportedInr": 635000
+    },
+    "SC05": {
+     "outreachAttempts": 0,
+     "brandsReached": 19,
+     "brandsResponded": 19,
+     "brandsMet": 15,
+     "brandsQualified": 15,
+     "opportunities": 9,
+     "confirmed": 9,
+     "confirmedCashReportedInr": 725000
+    },
+    "SC06": {
+     "outreachAttempts": 44,
+     "brandsReached": 20,
+     "brandsResponded": 10,
+     "brandsMet": 7,
+     "brandsQualified": 7,
+     "opportunities": 10,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    }
+   },
+   "openDealIds": [
+    "O027",
+    "O028",
+    "O030",
+    "O031",
+    "O032",
+    "O033",
+    "O035",
+    "O036",
+    "O037",
+    "O038",
+    "O040",
+    "O041",
+    "O042",
+    "O043",
+    "O045",
+    "O046",
+    "O047",
+    "O048",
+    "O050",
+    "O051",
+    "O052",
+    "O053",
+    "O055",
+    "O056",
+    "O057",
+    "O058"
+   ]
+  },
+  "2025-04-20": {
+   "target": "Sponsor revised plan",
+   "funnel": {
+    "brandsInResearch": 180,
+    "brandsReached": 180,
+    "brandsResponded": 109,
+    "brandsPositive": 77,
+    "brandsMet": 60,
+    "brandsQualified": 60,
+    "opportunities": 58,
+    "opportunitiesReachedProposal": 46,
+    "partnershipsConfirmed": 24
+   },
+   "value": {
+    "confirmedCashReportedInr": 2000000,
+    "confirmedInKindReportedInr": 240000,
+    "openCashProposedInr": 1440000
+   },
+   "qualificationCounts": {
+    "dormant": 63,
+    "qualified": 60,
+    "engaged": 28,
+    "unqualified": 21,
+    "unreviewed": 8
+   },
+   "activity": {
+    "outreachAttempts": 322,
+    "replies": 131,
+    "meetingsHeld": 60,
+    "optOutContacts": 7
+   },
+   "pipelineCounts": {
+    "open": 26,
+    "lost": 7,
+    "withdrawn": 1
+   },
+   "byCampaign": {
+    "SC01": {
+     "outreachAttempts": 224,
+     "brandsReached": 91,
+     "brandsResponded": 34,
+     "brandsMet": 7,
+     "brandsQualified": 7,
+     "opportunities": 11,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC02": {
+     "outreachAttempts": 0,
+     "brandsReached": 8,
+     "brandsResponded": 8,
+     "brandsMet": 8,
+     "brandsQualified": 8,
+     "opportunities": 9,
+     "confirmed": 8,
+     "confirmedCashReportedInr": 640000
+    },
+    "SC03": {
+     "outreachAttempts": 54,
+     "brandsReached": 37,
+     "brandsResponded": 30,
+     "brandsMet": 10,
+     "brandsQualified": 10,
+     "opportunities": 12,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    },
+    "SC04": {
+     "outreachAttempts": 0,
+     "brandsReached": 17,
+     "brandsResponded": 17,
+     "brandsMet": 13,
+     "brandsQualified": 13,
+     "opportunities": 7,
+     "confirmed": 7,
+     "confirmedCashReportedInr": 635000
+    },
+    "SC05": {
+     "outreachAttempts": 0,
+     "brandsReached": 19,
+     "brandsResponded": 19,
+     "brandsMet": 15,
+     "brandsQualified": 15,
+     "opportunities": 9,
+     "confirmed": 9,
+     "confirmedCashReportedInr": 725000
+    },
+    "SC06": {
+     "outreachAttempts": 44,
+     "brandsReached": 20,
+     "brandsResponded": 10,
+     "brandsMet": 7,
+     "brandsQualified": 7,
+     "opportunities": 10,
+     "confirmed": 0,
+     "confirmedCashReportedInr": 0
+    }
+   },
+   "openDealIds": [
+    "O027",
+    "O028",
+    "O030",
+    "O031",
+    "O032",
+    "O033",
+    "O035",
+    "O036",
+    "O037",
+    "O038",
+    "O040",
+    "O041",
+    "O042",
+    "O043",
+    "O045",
+    "O046",
+    "O047",
+    "O048",
+    "O050",
+    "O051",
+    "O052",
+    "O053",
+    "O055",
+    "O056",
+    "O057",
+    "O058"
+   ]
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+  "_note": "Slide 1 model inputs. Every parameter carries a label (Sourced = 2025 workbook or cited link; Assumed = planning judgement) and a basis. Edit here; run model.py.",
+  "event_date": "2027-04-10",
+  "season_weeks": 18,
+  "scenarios": {
+    "base": {
+      "renewal_pool_cash_partners": {
+        "value": 20,
+        "label": "Sourced",
+        "basis": "20 confirmed cash partners in 2025"
+      },
+      "renewal_rate": {
+        "value": 0.4,
+        "label": "Assumed",
+        "basis": "No published sponsorship renewal rate found (research/market-research.md §5). Planning assumption; top sensitivity."
+      },
+      "renewal_value_uplift": {
+        "value": 1.0,
+        "label": "Assumed",
+        "basis": "flat renewals"
+      },
+      "new_warm_brands": {
+        "value": 60,
+        "label": "Assumed",
+        "basis": "2025 warm intake 44 (Sourced) + structured referral programme"
+      },
+      "warm_brand_to_opp": {
+        "value": 0.57,
+        "label": "Sourced",
+        "basis": "2025 warm: 25 opportunities / 44 brands"
+      },
+      "warm_opp_to_close": {
+        "value": 0.8,
+        "label": "Assumed",
+        "basis": "2025 warm 24/25 = 96% (Sourced), haircut for scale and new sources"
+      },
+      "cold_brands": {
+        "value": 60,
+        "label": "Assumed",
+        "basis": "cold cut from 141 to a 60-brand targeted test"
+      },
+      "cold_brand_to_opp": {
+        "value": 0.23,
+        "label": "Sourced",
+        "basis": "2025 cold: 33 / 141"
+      },
+      "cold_opp_to_close": {
+        "value": 0.0,
+        "label": "Sourced",
+        "basis": "2025 cold: 0 net of 33"
+      },
+      "cash_share": {
+        "value": 0.83,
+        "label": "Sourced",
+        "basis": "20 of 24 confirmed deals were cash"
+      },
+      "avg_cash_deal_inr": {
+        "value": 100000,
+        "label": "Sourced",
+        "basis": "₹20.0L / 20 cash deals"
+      },
+      "reversal_rate": {
+        "value": 0.04,
+        "label": "Sourced",
+        "basis": "1 of 25 ever-confirmed withdrawn (O006)"
+      },
+      "advance_share": {
+        "value": 0.5,
+        "label": "Assumed",
+        "basis": "Policy, not market data: no payment-term norm found (§3). Contract asks 50% at signing."
+      },
+      "balance_collected_pre_event": {
+        "value": 0.7,
+        "label": "Assumed",
+        "basis": "Assumed: no collection-rate data found (§3). Balance due 14 days pre-event; 30% slip past the festival."
+      },
+      "opps_per_owner_cap": {
+        "value": 25,
+        "label": "Assumed",
+        "basis": "2025: 58 opportunities / 3 owners = 19 each, while carrying 683 cold touches"
+      },
+      "owners": {
+        "value": 3,
+        "label": "Sourced",
+        "basis": "3 deal owners in 2025 opportunity history"
+      }
+    },
+    "stretch": {
+      "renewal_rate": {
+        "value": 0.5,
+        "label": "Assumed",
+        "basis": "Assumed: renewal offer with activation report and early-bird price."
+      },
+      "renewal_value_uplift": {
+        "value": 1.1,
+        "label": "Assumed",
+        "basis": "Assumed: tiered packages with an activation report; +10% on renewals only"
+      },
+      "new_warm_brands": {
+        "value": 72,
+        "label": "Assumed",
+        "basis": "Assumed: referral programme + agency partners; 2025 warm intake was 44 (Sourced)"
+      },
+      "warm_opp_to_close": {
+        "value": 0.82,
+        "label": "Assumed",
+        "basis": "Assumed: slightly above base 80%, well below the 2025 96%"
+      },
+      "avg_cash_deal_inr": {
+        "value": 105000,
+        "label": "Assumed",
+        "basis": "Assumed: +5% mix shift from tiers; 2025 mean ₹1.0L (Sourced)"
+      },
+      "advance_share": {
+        "value": 0.6,
+        "label": "Assumed",
+        "basis": "Policy: 100% upfront for deals ≤₹75k, 50% above."
+      },
+      "balance_collected_pre_event": {
+        "value": 0.8,
+        "label": "Assumed",
+        "basis": "Assumed: earlier signing (renewals close in Jan–Feb) leaves time to chase."
+      }
+    }
+  }
+}
